@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-08",
+    "mode": "f",
+    "generated_at": "2026-12-08T13:38:52Z",
+    "run_ok": true,
+    "n_obs_stations": 5,
+    "n_past_cycles": 5
+  },
+  {
     "date": "2026-12-06",
     "mode": "f",
     "generated_at": "2026-12-06T13:21:14Z",
